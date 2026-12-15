@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Commissioni di trading: quanto costano davvero in 10 anni</title>
+  <meta name="description" content="Quanto pesano commissioni, spread, cambio valuta, Tobin tax e TER: esempi su un PAC e su un trader attivo in 10 anni e come ridurre i costi." />
+  <meta name="keywords" content="commissioni trading, costi broker, quanto costano le commissioni, Tobin tax 2026, spread denaro lettera, costo cambio valuta broker, commissioni PAC" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://calcolatoretrading.it/blog/commissioni-trading-quanto-costano" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Commissioni di trading: quanto costano davvero in 10 anni" />
+  <meta property="og:description" content="Tutti i costi di un ordine, PAC contro trading attivo con i numeri, cambio valuta, spread e Tobin tax 2026." />
+  <meta property="og:url" content="https://calcolatoretrading.it/blog/commissioni-trading-quanto-costano" />
+  <meta property="og:locale" content="it_IT" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Commissioni di trading: quanto costano davvero in 10 anni","description":"Tutti i costi di un ordine, PAC contro trading attivo con i numeri, cambio valuta, spread e Tobin tax 2026.","author":{"@type":"Organization","name":"CalcolatoreTrading.it"},"publisher":{"@type":"Organization","name":"CalcolatoreTrading.it","url":"https://calcolatoretrading.it/"},"datePublished":"2026-12-15","dateModified":"2026-12-15","inLanguage":"it","mainEntityOfPage":{"@type":"WebPage","@id":"https://calcolatoretrading.it/blog/commissioni-trading-quanto-costano"}}</script>
+
+  <!-- GOOGLE ADSENSE -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1145255592067202" crossorigin="anonymous"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{--bg:#0a0c0f;--bg2:#10141a;--bg3:#161c25;--border:rgba(255,255,255,0.07);--border2:rgba(255,255,255,0.12);--text:#e8edf5;--text2:#8a95a8;--text3:#6b7588;--accent:#00d4a8;--accent-glow:rgba(0,212,168,0.15);--radius:12px;--radius-lg:20px}
+    html{scroll-behavior:smooth}
+    body{background:var(--bg);color:var(--text);font-family:'Cormorant Garamond',Georgia,serif;font-size:20px;line-height:1.55;-webkit-font-smoothing:antialiased}
+    nav{position:sticky;top:0;z-index:100;background:rgba(10,12,15,0.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:0 2rem}
+    .nav-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:60px}
+    .logo{font-family:'Syne',sans-serif;font-weight:800;font-size:1.2rem;color:var(--text);text-decoration:none;letter-spacing:-0.02em}
+    .logo span{color:var(--accent)}
+    .nav-links{display:flex;gap:1.5rem}
+    .nav-links a{font-size:0.85rem;font-family:'Syne',sans-serif;color:var(--text2);text-decoration:none;transition:color 0.2s}
+    .nav-links a:hover{color:var(--text)}
+    .nav-links a.active{color:var(--accent)}
+    .layout{max-width:1100px;margin:0 auto;padding:3rem 2rem;display:grid;grid-template-columns:1fr 300px;gap:3rem;align-items:start}
+    @media(max-width:900px){.layout{grid-template-columns:1fr;padding:2rem 1.5rem}}
+    .breadcrumb{font-size:14px;font-family:'Syne',sans-serif;color:var(--text3);margin-bottom:1.5rem}
+    .breadcrumb a{color:var(--text3);text-decoration:none}
+    .breadcrumb a:hover{color:var(--text2)}
+    .breadcrumb span{margin:0 6px}
+    .post-tag{display:inline-block;font-size:11px;font-family:'Syne',sans-serif;font-weight:500;color:var(--accent);background:var(--accent-glow);border:1px solid rgba(0,212,168,0.2);border-radius:99px;padding:3px 10px;letter-spacing:0.05em;margin-bottom:1rem}
+    h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:clamp(2.1rem,3.4vw,3rem);letter-spacing:-0.02em;color:var(--text);line-height:1.1;margin-bottom:1rem}
+    .post-meta{display:flex;gap:1.5rem;font-size:14px;font-family:'Syne',sans-serif;color:var(--text3);margin-bottom:2.5rem;padding-bottom:1.5rem;border-bottom:1px solid var(--border)}
+    .article h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.55rem;font-weight:700;line-height:1.2;color:var(--text);margin:2.5rem 0 0.75rem}
+    .article h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.2rem;font-weight:600;line-height:1.25;color:var(--text);margin:2rem 0 0.5rem}
+    .article p{color:var(--text2);margin-bottom:1.1rem;font-size:1rem;line-height:1.8}
+    .article strong{color:var(--text);font-weight:600}
+    .article a.inline{color:var(--accent);text-decoration:none}
+    .article a.inline:hover{text-decoration:underline}
+    .article ul,.article ol{margin:0.5rem 0 1.25rem 1.5rem}
+    .article ul li,.article ol li{color:var(--text2);margin-bottom:0.4rem;font-size:1rem;line-height:1.8}
+    .article table{width:100%;border-collapse:collapse;margin:1.25rem 0 1.75rem;font-family:'Syne',sans-serif;font-size:0.85rem}
+    .article table th,.article table td{border:1px solid var(--border2);padding:10px 12px;text-align:left;color:var(--text2)}
+    .article table th{background:var(--bg2);color:var(--text);font-weight:600}
+    .article table tr:nth-child(even) td{background:rgba(255,255,255,0.02)}
+    .formula-box{background:var(--bg2);border:1px solid var(--border2);border-left:3px solid var(--accent);border-radius:var(--radius);padding:1.25rem 1.5rem;margin:1.5rem 0;font-family:monospace;font-size:1rem;color:var(--accent);line-height:1.8}
+    .formula-box span{color:var(--text2);font-family:'Cormorant Garamond',Georgia,serif;font-size:0.9rem;display:block;margin-top:0.5rem}
+    .example-box{background:var(--bg2);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.5rem;margin:1.5rem 0}
+    .example-box-title{font-family:'Syne',sans-serif;font-size:0.85rem;font-weight:600;color:var(--accent);margin-bottom:0.75rem;letter-spacing:0.05em;text-transform:uppercase}
+    .example-box p{margin-bottom:0.5rem;font-size:0.95rem}
+    .example-box p:last-child{margin-bottom:0}
+    .cta-box{background:var(--bg2);border:1px solid rgba(0,212,168,0.3);border-radius:var(--radius-lg);padding:1.5rem;margin:2.5rem 0;text-align:center}
+    .cta-box p{color:var(--text2);font-size:0.95rem;margin-bottom:1rem}
+    .cta-btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#021a14;font-family:'Syne',sans-serif;font-size:0.9rem;font-weight:600;padding:11px 22px;border-radius:var(--radius);text-decoration:none;transition:background 0.2s}
+    .cta-btn:hover{background:#00eabe}
+    .ad-slot{width:100%;overflow:hidden;text-align:center}
+    .ad-wrap{margin:2rem 0}
+    .sidebar{display:flex;flex-direction:column;gap:1.25rem;position:sticky;top:80px}
+    .side-card{background:var(--bg2);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.25rem}
+    .side-title{font-family:'Syne',sans-serif;font-size:0.9rem;font-weight:600;color:var(--text);margin-bottom:0.75rem}
+    .tool-link{display:flex;align-items:center;justify-content:space-between;padding:9px 11px;background:var(--bg3);border:1px solid var(--border);border-radius:var(--radius);text-decoration:none;margin-bottom:7px;transition:border-color 0.2s}
+    .tool-link:last-child{margin-bottom:0}
+    .tool-link:hover{border-color:var(--border2)}
+    .tool-link-name{font-size:0.82rem;font-family:'Syne',sans-serif;color:var(--text)}
+    .post-link{display:block;padding:9px 0;border-bottom:1px solid var(--border);text-decoration:none}
+    .post-link:last-child{border-bottom:none}
+    .post-link-title{font-size:0.82rem;font-family:'Syne',sans-serif;color:var(--text2);line-height:1.4;transition:color 0.2s}
+    .post-link:hover .post-link-title{color:var(--text)}
+    footer{border-top:1px solid var(--border);padding:2rem}
+    .footer-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+    .footer-copy{font-size:0.82rem;font-family:'Syne',sans-serif;color:var(--text3)}
+    .footer-links{display:flex;gap:1.5rem}
+    .footer-links a{font-size:0.82rem;font-family:'Syne',sans-serif;color:var(--text3);text-decoration:none}
+    .footer-links a:hover{color:var(--text2)}
+    @media(prefers-color-scheme:light){:root{--bg:#f5f7fa;--bg2:#ffffff;--bg3:#eef0f4;--border:rgba(0,0,0,0.08);--border2:rgba(0,0,0,0.14);--text:#0f1923;--text2:#4a5568;--text3:#7a8599;--accent:#009e7e;--accent-glow:rgba(0,158,126,0.12);}body{background:var(--bg);color:var(--text);}nav{background:rgba(245,247,250,0.92);}}
+    .cookie-banner{position:fixed;left:0;right:0;bottom:0;z-index:200;background:var(--bg2);border-top:1px solid var(--border2);padding:1rem 1.5rem;display:flex;align-items:center;justify-content:center;gap:1.5rem;flex-wrap:wrap;box-shadow:0 -4px 24px rgba(0,0,0,0.35)}
+    .cookie-banner.hidden{display:none}
+    .cookie-banner p{font-size:0.85rem;color:var(--text2);margin:0;font-weight:300;max-width:640px}
+    .cookie-banner a{color:var(--accent)}
+    .cookie-banner .actions{display:flex;gap:0.75rem;flex-shrink:0}
+    .btn-sm{font-family:'Syne',sans-serif;font-size:0.8rem;font-weight:600;padding:8px 18px;border-radius:var(--radius);border:none;cursor:pointer;transition:opacity 0.2s}
+    .btn-primary.btn-sm{background:var(--accent);color:#021a14}
+    .btn-secondary.btn-sm{background:transparent;color:var(--text2);border:1px solid var(--border2)}
+    .btn-sm:hover{opacity:0.85}
+      /* nav secondari: niente comportamento "sticky" della barra principale */
+    nav.breadcrumb,nav.footer-links{position:static;z-index:auto;background:none;backdrop-filter:none;-webkit-backdrop-filter:none;border:0;padding:0}
+    /* mobile: menu e footer vanno a capo (niente scorrimento orizzontale) */
+    @media(max-width:700px){nav[role="navigation"]{padding:0 1rem}.nav-inner{height:auto;flex-direction:column;align-items:flex-start;gap:2px;padding:10px 0}.nav-links{flex-wrap:wrap;gap:0.25rem 1.1rem}.nav-links a{white-space:nowrap}.footer-links{flex-wrap:wrap;gap:0.5rem 1.25rem}}
+    .article{min-width:0}
+    @media(max-width:700px){.article table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}.article table th,.article table td{min-width:110px}}
+  </style>
+</head>
+<body>
+
+<nav role="navigation" aria-label="Navigazione principale">
+  <div class="nav-inner">
+    <a href="/" class="logo">Calcolatore<span>Trading</span>.it</a>
+    <div class="nav-links">
+      <a href="/calcolatore-interesse-composto">Interesse composto</a>
+      <a href="/calcolatore-criterio-kelly">Criterio di Kelly</a>
+      <a href="/calcolatore-prezzo-medio-azioni">Prezzo medio</a>
+      <a href="/calcolatore-plusvalenze-azioni">Plusvalenze</a>
+      <a href="/blog" class="active">Blog</a>
+    </div>
+  </div>
+</nav>
+
+<div class="layout">
+  <article class="article">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Home</a><span>&rsaquo;</span>
+      <a href="/blog">Blog</a><span>&rsaquo;</span>
+      <span>Commissioni di trading</span>
+    </nav>
+
+    <div class="post-tag">Costi</div>
+    <h1>Commissioni di trading: quanto costano davvero in 10 anni</h1>
+    <div class="post-meta">
+      <span>15 dicembre 2026</span>
+      <span>9 min di lettura</span>
+    </div>
+
+    <!-- SLOT 1: Top articolo -->
+    <div class="ad-wrap"><div class="ad-slot">
+      <!-- ADSENSE SLOT 1 — In-article -->
+      <ins class="adsbygoogle" style="display:block;text-align:center;" data-ad-layout="in-article" data-ad-format="fluid" data-ad-client="ca-pub-1145255592067202" data-ad-slot="4333580337"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div></div>
+
+    <h2>In breve</h2>
+    <p>Su un piano di accumulo con pochi ordini al mese, le commissioni pesano poco: qualche centinaio di euro in dieci anni. Su chi fa trading attivo pesano moltissimo: con 200 operazioni l'anno a 9 &euro; su un capitale di 50.000 &euro;, in dieci anni il costo supera i <strong>28.000 &euro;</strong> di capitale finale. In mezzo ci sono i costi che non compaiono come "commissione": cambio valuta, spread, Tobin tax, TER degli ETF. Spesso sono loro a fare la differenza.</p>
+
+    <h2>Tutti i costi di un ordine</h2>
+    <table>
+      <thead><tr><th>Costo</th><th>Quando lo paghi</th><th>Quanto pesa, di solito</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Commissione di negoziazione</strong></td><td>A ogni ordine</td><td>Da 0 &euro; a pi&ugrave; di 10 &euro;, fissa o in percentuale con un minimo</td></tr>
+        <tr><td><strong>Spread denaro-lettera</strong></td><td>A ogni acquisto e vendita, senza che compaia</td><td>0,02-0,1% sui titoli liquidi, anche 0,5% e oltre su quelli poco scambiati</td></tr>
+        <tr><td><strong>Cambio valuta</strong></td><td>Quando compri titoli in dollari o altra valuta</td><td>Da quasi zero allo 0,25-0,5% per ogni conversione</td></tr>
+        <tr><td><strong>Tobin tax</strong></td><td>Sugli acquisti di azioni italiane con capitalizzazione da 500 milioni in su</td><td>0,2% nel 2026 sui mercati regolamentati</td></tr>
+        <tr><td><strong>TER</strong></td><td>Ogni anno, dentro il prezzo dell'ETF</td><td>0,05-0,5% per gli ETF pi&ugrave; comuni</td></tr>
+        <tr><td><strong>Bollo o IVAFE</strong></td><td>Ogni anno sul valore del dossier</td><td>0,20%</td></tr>
+        <tr><td><strong>Canoni, inattivit&agrave;, dati di mercato</strong></td><td>Mensilmente o al trimestre, dipende dal broker</td><td>Da zero a qualche decina di euro l'anno</td></tr>
+      </tbody>
+    </table>
+    <p>Il bollo si paga comunque, con qualsiasi broker: il confronto vero &egrave; sugli altri costi.</p>
+
+    <h2>Caso 1: PAC su ETF, 300 &euro; al mese per 10 anni</h2>
+    <p>Ipotesi: un ordine al mese, rendimento lordo del 6% annuo, nessun altro costo. Cambia solo la commissione per ordine.</p>
+    <table>
+      <thead><tr><th>Commissione per ordine</th><th>Commissioni pagate in 10 anni</th><th>Capitale finale</th><th>Differenza</th></tr></thead>
+      <tbody>
+        <tr><td>0 &euro;</td><td>0 &euro;</td><td>48.979 &euro;</td><td>&mdash;</td></tr>
+        <tr><td>1 &euro;</td><td>120 &euro;</td><td>48.816 &euro;</td><td>&minus;163 &euro;</td></tr>
+        <tr><td>2,95 &euro;</td><td>354 &euro;</td><td>48.498 &euro;</td><td>&minus;481 &euro;</td></tr>
+        <tr><td>5 &euro;</td><td>600 &euro;</td><td>48.163 &euro;</td><td>&minus;816 &euro;</td></tr>
+      </tbody>
+    </table>
+    <p>La differenza finale &egrave; pi&ugrave; alta delle commissioni pagate perch&eacute; quei soldi, se fossero rimasti investiti, avrebbero reso anche loro. Il messaggio per&ograve; &egrave; chiaro: su un PAC, una commissione di qualche euro costa meno dell'1% del risultato. Contano di pi&ugrave; il <strong>TER</strong> dell'ETF e la <strong>costanza</strong> dei versamenti. Il calcolo completo di un PAC, con TER, bollo e tasse, &egrave; nella guida <a class="inline" href="/blog/pac-etf-rendimento-netto">PAC in ETF: quanto resta davvero</a>.</p>
+    <p>Un'avvertenza: con 50 &euro; al mese le stesse commissioni pesano sei volte di pi&ugrave;. Con importi piccoli conviene un broker con PAC gratuiti oppure ordini meno frequenti e pi&ugrave; grandi.</p>
+
+    <!-- SLOT 2: Meta articolo -->
+    <div class="ad-wrap"><div class="ad-slot">
+      <!-- ADSENSE SLOT 2 — In-article -->
+      <ins class="adsbygoogle" style="display:block;text-align:center;" data-ad-layout="in-article" data-ad-format="fluid" data-ad-client="ca-pub-1145255592067202" data-ad-slot="4333580337"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div></div>
+
+    <h2>Caso 2: trading attivo, 200 operazioni l'anno</h2>
+    <p>Ipotesi: capitale di <strong>50.000 &euro;</strong>, 200 operazioni l'anno (100 acquisti e 100 vendite) a <strong>9 &euro;</strong> ciascuna, rendimento lordo della strategia del 7% annuo.</p>
+    <div class="example-box">
+      <div class="example-box-title">Il conto</div>
+      <p>Commissioni annue: 200 &times; 9 = <strong>1.800 &euro;</strong>, cio&egrave; il <strong>3,6%</strong> del capitale. La strategia deve rendere il 3,6% solo per andare in pari con i costi.</p>
+      <p>Dopo 10 anni: senza commissioni il capitale arriva a <strong>98.358 &euro;</strong>. Con 3,6 punti di costi l'anno, a <strong>69.851 &euro;</strong>.</p>
+      <p>Differenza: <strong>28.507 &euro;</strong>, senza contare spread e Tobin tax.</p>
+    </div>
+    <p>Per chi fa trading la domanda giusta non &egrave; "quanto costa un ordine", ma "quanto rende la mia strategia <strong>dopo</strong> i costi". Se fai backtest, inserisci sempre commissioni e spread realistici. E ricorda che le commissioni, pur entrando nel calcolo della plusvalenza, riducono le tasse solo del 26% del loro importo: il resto &egrave; un costo pieno.</p>
+
+    <h2>Il costo nascosto del cambio valuta</h2>
+    <p>Quando compri un'azione americana con un conto in euro, il broker converte la valuta. Molti applicano un ricarico sul cambio dello <strong>0,25%</strong> o pi&ugrave;, che non compare come commissione.</p>
+    <div class="example-box">
+      <div class="example-box-title">Esempio</div>
+      <p>Compri 10.000 &euro; di azioni USA e le rivendi dopo un anno: cambio all'acquisto 0,25% (25 &euro;) e alla vendita 0,25% (circa 25 &euro;). Sono <strong>50 &euro;</strong>, pi&ugrave; di molte commissioni di negoziazione.</p>
+    </div>
+    <p>Due soluzioni: aprire un conto in valuta sul broker, se lo permette, oppure comprare lo stesso titolo o un ETF equivalente <strong>quotato in euro</strong>. Per gli ETF quasi sempre esiste una quotazione in euro su Borsa Italiana o Xetra.</p>
+
+    <h2>Lo spread: la commissione che non vedi</h2>
+    <p>Lo spread &egrave; la differenza tra il prezzo a cui puoi vendere (denaro) e quello a cui puoi comprare (lettera). Se compri e rivendi subito, perdi lo spread. Sui grandi titoli e sugli ETF pi&ugrave; scambiati &egrave; minimo; su azioni piccole, ETF poco liquidi e obbligazioni con pochi scambi pu&ograve; arrivare allo 0,5-1%.</p>
+    <p>Come difendersi: usa <strong>ordini con limite di prezzo</strong> invece degli ordini "al meglio", evita i primi e gli ultimi minuti di contrattazione, quando gli spread sono pi&ugrave; larghi, e per gli ETF scegli la quotazione con pi&ugrave; volumi.</p>
+
+    <h2>Tobin tax: quando si paga e quando no</h2>
+    <p>La Tobin tax si paga sugli <strong>acquisti</strong> di azioni di societ&agrave; con sede in Italia e capitalizzazione media di almeno 500 milioni di euro. Dal 2026 l'aliquota &egrave; lo <strong>0,2%</strong> sugli acquisti in Borsa (era lo 0,1%) e lo 0,4% fuori dai mercati regolamentati. La legge di bilancio per il 2027, in discussione a dicembre 2026, prevede un ulteriore raddoppio allo 0,4% sugli acquisti in Borsa, con l'ipotesi di alzare la soglia di esenzione a un miliardo di capitalizzazione: verifica il testo definitivo.</p>
+    <ul>
+      <li><strong>Non si paga</strong> su ETF, fondi, obbligazioni e titoli di Stato, sulle azioni di societ&agrave; con sede all'estero (anche se quotate a Milano, come Stellantis, Ferrari o STMicroelectronics) e sulle societ&agrave; sotto la soglia.</li>
+      <li><strong>Si calcola sul saldo netto della giornata</strong>: se compri e rivendi lo stesso titolo nello stesso giorno, il saldo &egrave; zero e non paghi. Chi fa intraday ne &egrave; quindi esente.</li>
+      <li>Sui <strong>derivati</strong> con sottostante azioni italiane si paga un importo fisso per contratto.</li>
+    </ul>
+    <p>Per chi compra e tiene per anni &egrave; un costo una tantum. Per chi fa swing trading su titoli italiani a grande capitalizzazione, 100 acquisti l'anno da 10.000 &euro; costano 2.000 &euro; di Tobin tax nel 2026, e potrebbero diventare 4.000 &euro; con le nuove regole.</p>
+
+    <h2>Come ridurre i costi, in ordine di impatto</h2>
+    <ol>
+      <li><strong>Fai meno operazioni.</strong> &Egrave; il risparmio pi&ugrave; grande e non dipende dal broker.</li>
+      <li><strong>Scegli ETF con TER basso</strong>: tra un TER dello 0,07% e uno dello 0,50%, su 50.000 &euro; per 20 anni la differenza vale migliaia di euro.</li>
+      <li><strong>Evita il cambio valuta</strong> comprando strumenti quotati in euro.</li>
+      <li><strong>Usa ordini con limite di prezzo</strong> per non regalare spread.</li>
+      <li><strong>Solo alla fine, confronta le commissioni</strong> tra broker, tenendo conto anche della comodit&agrave; fiscale: un broker in regime amministrato che costa un euro in pi&ugrave; a ordine pu&ograve; farti risparmiare ore di lavoro e il costo del commercialista. Vedi la guida <a class="inline" href="/blog/regime-amministrato-o-dichiarativo">regime amministrato o dichiarativo</a>.</li>
+    </ol>
+
+    <h2>Domande frequenti</h2>
+    <h3>Le commissioni si possono scaricare dalle tasse?</h3>
+    <p>Non come spesa a parte, ma entrano nel costo e nel ricavo di ogni operazione e quindi riducono la plusvalenza tassabile. Prova l'effetto con il <a class="inline" href="/calcolatore-plusvalenze-azioni">calcolatore delle plusvalenze</a>.</p>
+    <h3>I broker "a zero commissioni" sono davvero gratis?</h3>
+    <p>Spesso guadagnano in altri modi: spread pi&ugrave; ampi, ricarico sul cambio valuta, interessi trattenuti sulla liquidit&agrave;, pagamenti dai market maker per gli ordini. Non sono per forza pi&ugrave; cari, ma vanno confrontati su tutti i costi.</p>
+    <h3>Meglio una commissione fissa o in percentuale?</h3>
+    <p>Per ordini piccoli conviene la percentuale con un minimo basso; per ordini grandi la commissione fissa. Il punto di pareggio si calcola dividendo la commissione fissa per la percentuale: per esempio 5 &euro; fissi contro lo 0,10% si equivalgono su un ordine da 5.000 &euro;.</p>
+    <p><em>Questa guida ha scopo informativo e non costituisce consulenza finanziaria. Gli esempi usano rendimenti ipotetici; i costi effettivi dipendono dal broker e dal tipo di strumento.</em></p>
+
+    <div class="cta-box">
+      <p>Calcola l'effetto delle commissioni sulle tasse di una vendita.</p>
+      <a href="/calcolatore-plusvalenze-azioni" class="cta-btn">&#128176; Apri il calcolatore plusvalenze &rarr;</a>
+    </div>
+
+  </article>
+
+  <aside class="sidebar">
+    <div class="side-card">
+      <div class="side-title">Calcolatori</div>
+      <a href="/calcolatore-plusvalenze-azioni" class="tool-link"><span class="tool-link-name">&#128176; Calcolatore plusvalenze &rarr;</span></a>
+      <a href="/calcolatore-interesse-composto" class="tool-link"><span class="tool-link-name">&#128200; Interesse composto</span></a>
+      <a href="/calcolatore-dividendi-netti" class="tool-link"><span class="tool-link-name">&#128181; Dividendi netti</span></a>
+    </div>
+
+    <div class="side-card">
+      <div class="side-title">Altri articoli</div>
+      <a href="/blog/pac-etf-rendimento-netto" class="post-link"><div class="post-link-title">PAC in ETF: quanto resta dopo costi, bollo e tasse</div></a>
+      <a href="/blog/regime-amministrato-o-dichiarativo" class="post-link"><div class="post-link-title">Regime amministrato o dichiarativo</div></a>
+      <a href="/blog/tassazione-cfd-futures-opzioni" class="post-link"><div class="post-link-title">Tassazione di CFD, futures e opzioni</div></a>
+    </div>
+  </aside>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <span class="footer-copy">&copy; 2026 CalcolatoreTrading.it — Tutti i diritti riservati</span>
+    <nav class="footer-links"><a href="/">Home</a><a href="/blog">Blog</a><a href="/chi-siamo">Chi siamo</a><a href="/privacy">Privacy</a><a href="/cookie">Cookie</a><a href="/disclaimer">Disclaimer</a><a href="/contatti">Contatti</a></nav>
+  </div>
+</footer>
+
+
+<script src="/assets/site.js" defer></script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ca1afd8f2fb141e2a18a1fe4e8e09523"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

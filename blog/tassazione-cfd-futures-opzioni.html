@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tassazione di CFD, futures e opzioni in Italia</title>
+  <meta name="description" content="Come sono tassati CFD, futures e opzioni in Italia: redditi diversi al 26%, compensazione con le minusvalenze anche degli ETF, regime dichiarativo, costi e leva." />
+  <meta name="keywords" content="tassazione CFD, tassazione opzioni, tassazione futures, CFD tasse Italia, premio opzione tassazione, derivati redditi diversi 26%, covered call tasse" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://calcolatoretrading.it/blog/tassazione-cfd-futures-opzioni" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Tassazione di CFD, futures e opzioni in Italia" />
+  <meta property="og:description" content="Redditi diversi al 26%, premi delle opzioni, esempio con minusvalenze da ETF, broker esteri e cosa dichiarare." />
+  <meta property="og:url" content="https://calcolatoretrading.it/blog/tassazione-cfd-futures-opzioni" />
+  <meta property="og:locale" content="it_IT" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Tassazione di CFD, futures e opzioni in Italia","description":"Redditi diversi al 26%, premi delle opzioni, esempio con minusvalenze da ETF, broker esteri e cosa dichiarare.","author":{"@type":"Organization","name":"CalcolatoreTrading.it"},"publisher":{"@type":"Organization","name":"CalcolatoreTrading.it","url":"https://calcolatoretrading.it/"},"datePublished":"2026-12-15","dateModified":"2026-12-15","inLanguage":"it","mainEntityOfPage":{"@type":"WebPage","@id":"https://calcolatoretrading.it/blog/tassazione-cfd-futures-opzioni"}}</script>
+
+  <!-- GOOGLE ADSENSE -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1145255592067202" crossorigin="anonymous"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{--bg:#0a0c0f;--bg2:#10141a;--bg3:#161c25;--border:rgba(255,255,255,0.07);--border2:rgba(255,255,255,0.12);--text:#e8edf5;--text2:#8a95a8;--text3:#6b7588;--accent:#00d4a8;--accent-glow:rgba(0,212,168,0.15);--radius:12px;--radius-lg:20px}
+    html{scroll-behavior:smooth}
+    body{background:var(--bg);color:var(--text);font-family:'Cormorant Garamond',Georgia,serif;font-size:20px;line-height:1.55;-webkit-font-smoothing:antialiased}
+    nav{position:sticky;top:0;z-index:100;background:rgba(10,12,15,0.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:0 2rem}
+    .nav-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:60px}
+    .logo{font-family:'Syne',sans-serif;font-weight:800;font-size:1.2rem;color:var(--text);text-decoration:none;letter-spacing:-0.02em}
+    .logo span{color:var(--accent)}
+    .nav-links{display:flex;gap:1.5rem}
+    .nav-links a{font-size:0.85rem;font-family:'Syne',sans-serif;color:var(--text2);text-decoration:none;transition:color 0.2s}
+    .nav-links a:hover{color:var(--text)}
+    .nav-links a.active{color:var(--accent)}
+    .layout{max-width:1100px;margin:0 auto;padding:3rem 2rem;display:grid;grid-template-columns:1fr 300px;gap:3rem;align-items:start}
+    @media(max-width:900px){.layout{grid-template-columns:1fr;padding:2rem 1.5rem}}
+    .breadcrumb{font-size:14px;font-family:'Syne',sans-serif;color:var(--text3);margin-bottom:1.5rem}
+    .breadcrumb a{color:var(--text3);text-decoration:none}
+    .breadcrumb a:hover{color:var(--text2)}
+    .breadcrumb span{margin:0 6px}
+    .post-tag{display:inline-block;font-size:11px;font-family:'Syne',sans-serif;font-weight:500;color:var(--accent);background:var(--accent-glow);border:1px solid rgba(0,212,168,0.2);border-radius:99px;padding:3px 10px;letter-spacing:0.05em;margin-bottom:1rem}
+    h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:clamp(2.1rem,3.4vw,3rem);letter-spacing:-0.02em;color:var(--text);line-height:1.1;margin-bottom:1rem}
+    .post-meta{display:flex;gap:1.5rem;font-size:14px;font-family:'Syne',sans-serif;color:var(--text3);margin-bottom:2.5rem;padding-bottom:1.5rem;border-bottom:1px solid var(--border)}
+    .article h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.55rem;font-weight:700;line-height:1.2;color:var(--text);margin:2.5rem 0 0.75rem}
+    .article h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.2rem;font-weight:600;line-height:1.25;color:var(--text);margin:2rem 0 0.5rem}
+    .article p{color:var(--text2);margin-bottom:1.1rem;font-size:1rem;line-height:1.8}
+    .article strong{color:var(--text);font-weight:600}
+    .article a.inline{color:var(--accent);text-decoration:none}
+    .article a.inline:hover{text-decoration:underline}
+    .article ul,.article ol{margin:0.5rem 0 1.25rem 1.5rem}
+    .article ul li,.article ol li{color:var(--text2);margin-bottom:0.4rem;font-size:1rem;line-height:1.8}
+    .article table{width:100%;border-collapse:collapse;margin:1.25rem 0 1.75rem;font-family:'Syne',sans-serif;font-size:0.85rem}
+    .article table th,.article table td{border:1px solid var(--border2);padding:10px 12px;text-align:left;color:var(--text2)}
+    .article table th{background:var(--bg2);color:var(--text);font-weight:600}
+    .article table tr:nth-child(even) td{background:rgba(255,255,255,0.02)}
+    .formula-box{background:var(--bg2);border:1px solid var(--border2);border-left:3px solid var(--accent);border-radius:var(--radius);padding:1.25rem 1.5rem;margin:1.5rem 0;font-family:monospace;font-size:1rem;color:var(--accent);line-height:1.8}
+    .formula-box span{color:var(--text2);font-family:'Cormorant Garamond',Georgia,serif;font-size:0.9rem;display:block;margin-top:0.5rem}
+    .example-box{background:var(--bg2);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.5rem;margin:1.5rem 0}
+    .example-box-title{font-family:'Syne',sans-serif;font-size:0.85rem;font-weight:600;color:var(--accent);margin-bottom:0.75rem;letter-spacing:0.05em;text-transform:uppercase}
+    .example-box p{margin-bottom:0.5rem;font-size:0.95rem}
+    .example-box p:last-child{margin-bottom:0}
+    .cta-box{background:var(--bg2);border:1px solid rgba(0,212,168,0.3);border-radius:var(--radius-lg);padding:1.5rem;margin:2.5rem 0;text-align:center}
+    .cta-box p{color:var(--text2);font-size:0.95rem;margin-bottom:1rem}
+    .cta-btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#021a14;font-family:'Syne',sans-serif;font-size:0.9rem;font-weight:600;padding:11px 22px;border-radius:var(--radius);text-decoration:none;transition:background 0.2s}
+    .cta-btn:hover{background:#00eabe}
+    .ad-slot{width:100%;overflow:hidden;text-align:center}
+    .ad-wrap{margin:2rem 0}
+    .sidebar{display:flex;flex-direction:column;gap:1.25rem;position:sticky;top:80px}
+    .side-card{background:var(--bg2);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.25rem}
+    .side-title{font-family:'Syne',sans-serif;font-size:0.9rem;font-weight:600;color:var(--text);margin-bottom:0.75rem}
+    .tool-link{display:flex;align-items:center;justify-content:space-between;padding:9px 11px;background:var(--bg3);border:1px solid var(--border);border-radius:var(--radius);text-decoration:none;margin-bottom:7px;transition:border-color 0.2s}
+    .tool-link:last-child{margin-bottom:0}
+    .tool-link:hover{border-color:var(--border2)}
+    .tool-link-name{font-size:0.82rem;font-family:'Syne',sans-serif;color:var(--text)}
+    .post-link{display:block;padding:9px 0;border-bottom:1px solid var(--border);text-decoration:none}
+    .post-link:last-child{border-bottom:none}
+    .post-link-title{font-size:0.82rem;font-family:'Syne',sans-serif;color:var(--text2);line-height:1.4;transition:color 0.2s}
+    .post-link:hover .post-link-title{color:var(--text)}
+    footer{border-top:1px solid var(--border);padding:2rem}
+    .footer-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+    .footer-copy{font-size:0.82rem;font-family:'Syne',sans-serif;color:var(--text3)}
+    .footer-links{display:flex;gap:1.5rem}
+    .footer-links a{font-size:0.82rem;font-family:'Syne',sans-serif;color:var(--text3);text-decoration:none}
+    .footer-links a:hover{color:var(--text2)}
+    @media(prefers-color-scheme:light){:root{--bg:#f5f7fa;--bg2:#ffffff;--bg3:#eef0f4;--border:rgba(0,0,0,0.08);--border2:rgba(0,0,0,0.14);--text:#0f1923;--text2:#4a5568;--text3:#7a8599;--accent:#009e7e;--accent-glow:rgba(0,158,126,0.12);}body{background:var(--bg);color:var(--text);}nav{background:rgba(245,247,250,0.92);}}
+    .cookie-banner{position:fixed;left:0;right:0;bottom:0;z-index:200;background:var(--bg2);border-top:1px solid var(--border2);padding:1rem 1.5rem;display:flex;align-items:center;justify-content:center;gap:1.5rem;flex-wrap:wrap;box-shadow:0 -4px 24px rgba(0,0,0,0.35)}
+    .cookie-banner.hidden{display:none}
+    .cookie-banner p{font-size:0.85rem;color:var(--text2);margin:0;font-weight:300;max-width:640px}
+    .cookie-banner a{color:var(--accent)}
+    .cookie-banner .actions{display:flex;gap:0.75rem;flex-shrink:0}
+    .btn-sm{font-family:'Syne',sans-serif;font-size:0.8rem;font-weight:600;padding:8px 18px;border-radius:var(--radius);border:none;cursor:pointer;transition:opacity 0.2s}
+    .btn-primary.btn-sm{background:var(--accent);color:#021a14}
+    .btn-secondary.btn-sm{background:transparent;color:var(--text2);border:1px solid var(--border2)}
+    .btn-sm:hover{opacity:0.85}
+      /* nav secondari: niente comportamento "sticky" della barra principale */
+    nav.breadcrumb,nav.footer-links{position:static;z-index:auto;background:none;backdrop-filter:none;-webkit-backdrop-filter:none;border:0;padding:0}
+    /* mobile: menu e footer vanno a capo (niente scorrimento orizzontale) */
+    @media(max-width:700px){nav[role="navigation"]{padding:0 1rem}.nav-inner{height:auto;flex-direction:column;align-items:flex-start;gap:2px;padding:10px 0}.nav-links{flex-wrap:wrap;gap:0.25rem 1.1rem}.nav-links a{white-space:nowrap}.footer-links{flex-wrap:wrap;gap:0.5rem 1.25rem}}
+    .article{min-width:0}
+    @media(max-width:700px){.article table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}.article table th,.article table td{min-width:110px}}
+  </style>
+</head>
+<body>
+
+<nav role="navigation" aria-label="Navigazione principale">
+  <div class="nav-inner">
+    <a href="/" class="logo">Calcolatore<span>Trading</span>.it</a>
+    <div class="nav-links">
+      <a href="/calcolatore-interesse-composto">Interesse composto</a>
+      <a href="/calcolatore-criterio-kelly">Criterio di Kelly</a>
+      <a href="/calcolatore-prezzo-medio-azioni">Prezzo medio</a>
+      <a href="/calcolatore-plusvalenze-azioni">Plusvalenze</a>
+      <a href="/blog" class="active">Blog</a>
+    </div>
+  </div>
+</nav>
+
+<div class="layout">
+  <article class="article">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Home</a><span>&rsaquo;</span>
+      <a href="/blog">Blog</a><span>&rsaquo;</span>
+      <span>CFD, futures e opzioni</span>
+    </nav>
+
+    <div class="post-tag">Fiscalit&agrave;</div>
+    <h1>Tassazione di CFD, futures e opzioni in Italia</h1>
+    <div class="post-meta">
+      <span>15 dicembre 2026</span>
+      <span>9 min di lettura</span>
+    </div>
+
+    <!-- SLOT 1: Top articolo -->
+    <div class="ad-wrap"><div class="ad-slot">
+      <!-- ADSENSE SLOT 1 — In-article -->
+      <ins class="adsbygoogle" style="display:block;text-align:center;" data-ad-layout="in-article" data-ad-format="fluid" data-ad-client="ca-pub-1145255592067202" data-ad-slot="4333580337"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div></div>
+
+    <h2>In breve</h2>
+    <p>Guadagni e perdite su <strong>CFD, futures e opzioni</strong> sono tutti <strong>redditi diversi</strong>, tassati al <strong>26%</strong>. A differenza degli ETF, qui le perdite e i guadagni si compensano in entrambi i sensi: una perdita su un future riduce le tasse sul guadagno di un'opzione o di un'azione, e viceversa. E le minusvalenze accumulate con gli ETF possono essere assorbite dai guadagni sui derivati.</p>
+    <p>La parte difficile non &egrave; l'aliquota, ma il calcolo: tante operazioni, spesso in valuta, e molti broker di CFD che non fanno da sostituto d'imposta.</p>
+
+    <h2>Come si tassa ogni strumento</h2>
+    <table>
+      <thead><tr><th>Strumento</th><th>Cosa &egrave; tassato</th><th>Quando</th></tr></thead>
+      <tbody>
+        <tr><td><strong>CFD</strong> (su azioni, indici, valute, materie prime)</td><td>Il differenziale tra apertura e chiusura</td><td>Alla chiusura della posizione</td></tr>
+        <tr><td><strong>Futures</strong></td><td>Il differenziale tra apertura e chiusura</td><td>Alla chiusura o alla scadenza (i margini giornalieri non contano)</td></tr>
+        <tr><td><strong>Opzione comprata e rivenduta</strong></td><td>Premio incassato meno premio pagato</td><td>Alla vendita</td></tr>
+        <tr><td><strong>Opzione comprata che scade senza valore</strong></td><td>Il premio pagato diventa una minusvalenza</td><td>Alla scadenza</td></tr>
+        <tr><td><strong>Opzione venduta che scade senza valore</strong></td><td>Il premio incassato &egrave; un reddito diverso</td><td>Alla scadenza</td></tr>
+        <tr><td><strong>Opzione esercitata con consegna del sottostante</strong></td><td>Il premio entra nel costo o nel ricavo delle azioni consegnate</td><td>Quando vendi le azioni</td></tr>
+      </tbody>
+    </table>
+    <p>Tutti questi risultati sono tassati al 26%, anche quando il sottostante &egrave; un titolo di Stato o un indice obbligazionario. L'aliquota ridotta del 12,5% vale solo per chi possiede direttamente i titoli di Stato.</p>
+
+    <h3>CFD su valute: niente soglia</h3>
+    <p>Per le <strong>valute vere</strong> tenute sul conto, i guadagni di cambio si tassano solo se la giacenza supera 51.645,69 &euro; per sette giorni lavorativi consecutivi. I <strong>CFD su valute</strong> e il forex con leva sono invece derivati: i differenziali sono sempre tassati al 26%, a qualsiasi importo.</p>
+
+    <h2>Il vantaggio fiscale: le minusvalenze si usano davvero</h2>
+    <div class="example-box">
+      <div class="example-box-title">Esempio: un anno con derivati, azioni ed ETF</div>
+      <p>Nel 2026, in regime dichiarativo:</p>
+      <p>Vendi put su azioni e incassi <strong>2.400 &euro;</strong> di premi, tutte scadute senza esercizio: +2.400 &euro;.</p>
+      <p>Chiudi due futures: uno con +1.100 &euro;, l'altro con &minus;1.900 &euro;.</p>
+      <p>Un'opzione comprata scade senza valore: &minus;600 &euro; di premio.</p>
+      <p>Hai nello zainetto <strong>800 &euro;</strong> di minusvalenze del 2024 da un ETF venduto in perdita.</p>
+      <p><strong>Risultato</strong>: 2.400 + 1.100 &minus; 1.900 &minus; 600 = 1.000 &euro;, meno gli 800 &euro; dell'ETF = <strong>200 &euro;</strong> imponibili. Imposta: 200 &times; 26% = <strong>52 &euro;</strong>.</p>
+    </div>
+    <p>Lo stesso guadagno di 1.000 &euro; fatto con un ETF sarebbe stato tassato per intero (260 &euro;) senza poter usare lo zainetto. Perch&eacute; succede &egrave; spiegato nella guida alle <a class="inline" href="/blog/tasse-etf-minusvalenze">tasse sugli ETF</a>.</p>
+
+    <!-- SLOT 2: Meta articolo -->
+    <div class="ad-wrap"><div class="ad-slot">
+      <!-- ADSENSE SLOT 2 — In-article -->
+      <ins class="adsbygoogle" style="display:block;text-align:center;" data-ad-layout="in-article" data-ad-format="fluid" data-ad-client="ca-pub-1145255592067202" data-ad-slot="4333580337"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div></div>
+
+    <h2>Amministrato o dichiarativo con i derivati</h2>
+    <p>La maggior parte dei broker di CFD e futures per privati &egrave; estera e lavora in <strong>regime dichiarativo</strong>: Interactive Brokers, XTB, eToro, Plus500 e molti altri. Alcuni offrono il regime amministrato ai clienti italiani, per esempio IG e ActivTrades, che lo attivano su richiesta, e le banche italiane per i derivati quotati su Borsa Italiana.</p>
+    <p>In dichiarativo devi:</p>
+    <ol>
+      <li>scaricare dal broker il <strong>rendiconto delle posizioni chiuse</strong> dell'anno;</li>
+      <li>convertire ogni risultato in euro al cambio del giorno di chiusura, se il conto &egrave; in valuta;</li>
+      <li>sommare guadagni e perdite e riportarli nella sezione II del <strong>quadro RT</strong> (o del quadro T del 730);</li>
+      <li>pagare il 26% con l'F24, codice tributo 1100, entro il 30 giugno dell'anno dopo;</li>
+      <li>dichiarare il conto nel <strong>quadro RW</strong> e pagare l'IVAFE sul valore a fine anno.</li>
+    </ol>
+    <p>I passaggi nel dettaglio sono nelle guide al <a class="inline" href="/blog/quadro-rt-plusvalenze-come-compilare">quadro RT</a> e sul <a class="inline" href="/blog/broker-estero-quadro-rw-ivafe">broker estero, quadro RW e IVAFE</a>. Un consiglio pratico: scarica il rendiconto a gennaio, non a giugno. Con centinaia di operazioni, ricostruire i conti all'ultimo momento richiede giorni.</p>
+
+    <h2>Costi che incidono sul risultato</h2>
+    <ul>
+      <li><strong>Commissioni e spread</strong>: sui CFD spesso la commissione &egrave; nello spread. Riducono il differenziale e quindi la base tassabile.</li>
+      <li><strong>Finanziamento overnight</strong>: tenere aperto un CFD oltre la giornata costa un interesse giornaliero, che su posizioni lunghe settimane o mesi pu&ograve; superare il guadagno. Controlla come il tuo broker lo riporta nel rendiconto fiscale.</li>
+      <li><strong>Tobin tax sui derivati</strong>: per i derivati con sottostante azioni italiane soggette all'imposta si paga un importo fisso per contratto, che dipende dal tipo di strumento e dal valore.</li>
+    </ul>
+    <p>Quanto pesano i costi su chi fa molte operazioni &egrave; spiegato, con i numeri, nella guida alle <a class="inline" href="/blog/commissioni-trading-quanto-costano">commissioni di trading</a>.</p>
+
+    <h2>Prima delle tasse: il rischio</h2>
+    <p>CFD e futures usano la <strong>leva</strong>: con poco capitale muovi posizioni grandi, e guadagni e perdite si moltiplicano. Per i clienti privati le regole europee limitano la leva sui CFD: fino a 30 volte sulle valute principali, 20 sugli indici principali e sull'oro, 10 su altre materie prime e indici minori, 5 sulle azioni, 2 sulle criptovalute. Il broker deve anche impedire che il saldo vada sotto zero.</p>
+    <p>Ogni broker &egrave; obbligato a pubblicare la percentuale di clienti privati che perdono denaro con i CFD, ed &egrave; quasi sempre la maggioranza. Prima di aprire una posizione, calcola quanto capitale rischi su ogni operazione: la guida al <a class="inline" href="/blog/position-sizing-quante-azioni-comprare">position sizing</a> e il <a class="inline" href="/calcolatore-criterio-kelly">calcolatore del criterio di Kelly</a> aiutano a non esagerare.</p>
+
+    <h2>Errori comuni nel dichiarare i derivati</h2>
+    <ol>
+      <li><strong>Dichiarare solo i guadagni.</strong> Le perdite vanno dichiarate anche negli anni in rosso: se non le indichi nel quadro RT, non puoi usarle negli anni successivi.</li>
+      <li><strong>Usare i saldi in dollari del rendiconto.</strong> Ogni risultato va convertito in euro al cambio del giorno di chiusura della posizione.</li>
+      <li><strong>Considerare il saldo del conto come guadagno.</strong> Il conto si muove anche per versamenti, prelievi, interessi e costi di finanziamento: conta solo la somma dei differenziali sulle posizioni chiuse.</li>
+      <li><strong>Mettere i premi delle opzioni nel quadro RM.</strong> Sono redditi diversi e vanno nel quadro RT, come i differenziali.</li>
+      <li><strong>Dimenticare il quadro RW.</strong> Anche un conto CFD con poche centinaia di euro su un broker estero va dichiarato.</li>
+    </ol>
+
+    <h2>Domande frequenti</h2>
+    <h3>Le perdite sui CFD compensano i guadagni sulle azioni?</h3>
+    <p>S&igrave;, sono tutti redditi diversi. In regime amministrato servono per&ograve; lo stesso broker e lo stesso conto; in dichiarativo puoi compensare tra broker diversi.</p>
+    <h3>Pago le tasse sui margini giornalieri dei futures?</h3>
+    <p>No. I margini di variazione addebitati o accreditati ogni giorno non sono redditi: il risultato tassabile si determina quando chiudi la posizione o alla scadenza.</p>
+    <h3>Vendo opzioni coperte (covered call) sulle mie azioni: come sono tassate?</h3>
+    <p>Se l'opzione scade senza valore, il premio incassato &egrave; un reddito diverso al 26%. Se viene esercitata e consegni le azioni, il premio si aggiunge al prezzo di vendita delle azioni e concorre alla plusvalenza o minusvalenza.</p>
+    <h3>I certificati sono tassati come i derivati?</h3>
+    <p>S&igrave;, i guadagni dei certificati sono redditi diversi al 26% e possono assorbire le minusvalenze, comprese quelle degli ETF.</p>
+    <p><em>Questa guida ha scopo informativo e non costituisce consulenza finanziaria o fiscale. I derivati con leva sono prodotti complessi e ad alto rischio; le regole fiscali sono aggiornate a dicembre 2026.</em></p>
+
+    <div class="cta-box">
+      <p>Stima le tasse sui tuoi risultati, minusvalenze comprese.</p>
+      <a href="/calcolatore-plusvalenze-azioni" class="cta-btn">&#128176; Apri il calcolatore plusvalenze &rarr;</a>
+    </div>
+
+  </article>
+
+  <aside class="sidebar">
+    <div class="side-card">
+      <div class="side-title">Calcolatori</div>
+      <a href="/calcolatore-plusvalenze-azioni" class="tool-link"><span class="tool-link-name">&#128176; Calcolatore plusvalenze &rarr;</span></a>
+      <a href="/calcolatore-interesse-composto" class="tool-link"><span class="tool-link-name">&#128200; Interesse composto</span></a>
+      <a href="/calcolatore-dividendi-netti" class="tool-link"><span class="tool-link-name">&#128181; Dividendi netti</span></a>
+    </div>
+
+    <div class="side-card">
+      <div class="side-title">Altri articoli</div>
+      <a href="/blog/quadro-rt-plusvalenze-come-compilare" class="post-link"><div class="post-link-title">Quadro RT: come dichiarare plusvalenze e minusvalenze</div></a>
+      <a href="/blog/broker-estero-quadro-rw-ivafe" class="post-link"><div class="post-link-title">Broker estero: quadro RW e IVAFE</div></a>
+      <a href="/blog/position-sizing-quante-azioni-comprare" class="post-link"><div class="post-link-title">Position sizing: quante azioni comprare</div></a>
+    </div>
+  </aside>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <span class="footer-copy">&copy; 2026 CalcolatoreTrading.it — Tutti i diritti riservati</span>
+    <nav class="footer-links"><a href="/">Home</a><a href="/blog">Blog</a><a href="/chi-siamo">Chi siamo</a><a href="/privacy">Privacy</a><a href="/cookie">Cookie</a><a href="/disclaimer">Disclaimer</a><a href="/contatti">Contatti</a></nav>
+  </div>
+</footer>
+
+
+<script src="/assets/site.js" defer></script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ca1afd8f2fb141e2a18a1fe4e8e09523"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

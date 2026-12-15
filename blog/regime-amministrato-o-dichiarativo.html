@@ -98,6 +98,8 @@
     nav.breadcrumb,nav.footer-links{position:static;z-index:auto;background:none;backdrop-filter:none;-webkit-backdrop-filter:none;border:0;padding:0}
     /* mobile: menu e footer vanno a capo (niente scorrimento orizzontale) */
     @media(max-width:700px){nav[role="navigation"]{padding:0 1rem}.nav-inner{height:auto;flex-direction:column;align-items:flex-start;gap:2px;padding:10px 0}.nav-links{flex-wrap:wrap;gap:0.25rem 1.1rem}.nav-links a{white-space:nowrap}.footer-links{flex-wrap:wrap;gap:0.5rem 1.25rem}}
+    .article{min-width:0}
+    @media(max-width:700px){.article table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}.article table th,.article table td{min-width:110px}}
   </style>
 </head>
 <body>
@@ -205,6 +207,7 @@
     <ul>
       <li><strong>Perdite bloccate nel singolo conto</strong>, come nell'esempio sopra.</li>
       <li><strong>Tasse pagate subito</strong>, quindi meno capitale che lavora.</li>
+      <li><strong>Commissioni a volte pi&ugrave; alte</strong>: quanto pesano davvero lo trovi nella guida alle <a class="inline" href="/blog/commissioni-trading-quanto-costano">commissioni di trading</a>.</li>
       <li><strong>Nessuna scelta sul prezzo di carico</strong>: si usa il costo medio ponderato. Sul lungo periodo le tasse totali sono le stesse, cambia solo in quale anno le paghi.</li>
     </ul>
     <p>In cambio hai zero adempimenti, zero calcoli e zero rischio di errore. Per la maggior parte dei risparmiatori che fanno un PAC su ETF con un solo broker, &egrave; lo scambio giusto.</p>

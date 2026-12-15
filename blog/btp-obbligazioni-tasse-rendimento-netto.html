@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BTP e obbligazioni: tasse al 12,5% e 26% e rendimento netto</title>
+  <meta name="description" content="Come sono tassati BTP, BOT e obbligazioni: 12,5% o 26%, come calcolare il rendimento netto, acquisto sopra o sotto 100, minusvalenze al 48,08%, successione e ISEE." />
+  <meta name="keywords" content="tassazione BTP, BTP 12,5%, obbligazioni tassazione 26%, rendimento netto BTP, scarto di emissione, minusvalenze titoli di Stato 48,08%, BTP ISEE" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://calcolatoretrading.it/blog/btp-obbligazioni-tasse-rendimento-netto" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="BTP e obbligazioni: tasse al 12,5% e 26% e rendimento netto" />
+  <meta property="og:description" content="Aliquote strumento per strumento, calcolo del rendimento netto con esempio, minusvalenze sui titoli di Stato, successione e ISEE." />
+  <meta property="og:url" content="https://calcolatoretrading.it/blog/btp-obbligazioni-tasse-rendimento-netto" />
+  <meta property="og:locale" content="it_IT" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"BTP e obbligazioni: tasse al 12,5% e 26% e rendimento netto","description":"Aliquote strumento per strumento, calcolo del rendimento netto con esempio, minusvalenze sui titoli di Stato, successione e ISEE.","author":{"@type":"Organization","name":"CalcolatoreTrading.it"},"publisher":{"@type":"Organization","name":"CalcolatoreTrading.it","url":"https://calcolatoretrading.it/"},"datePublished":"2026-12-15","dateModified":"2026-12-15","inLanguage":"it","mainEntityOfPage":{"@type":"WebPage","@id":"https://calcolatoretrading.it/blog/btp-obbligazioni-tasse-rendimento-netto"}}</script>
+
+  <!-- GOOGLE ADSENSE -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1145255592067202" crossorigin="anonymous"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{--bg:#0a0c0f;--bg2:#10141a;--bg3:#161c25;--border:rgba(255,255,255,0.07);--border2:rgba(255,255,255,0.12);--text:#e8edf5;--text2:#8a95a8;--text3:#6b7588;--accent:#00d4a8;--accent-glow:rgba(0,212,168,0.15);--radius:12px;--radius-lg:20px}
+    html{scroll-behavior:smooth}
+    body{background:var(--bg);color:var(--text);font-family:'Cormorant Garamond',Georgia,serif;font-size:20px;line-height:1.55;-webkit-font-smoothing:antialiased}
+    nav{position:sticky;top:0;z-index:100;background:rgba(10,12,15,0.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:0 2rem}
+    .nav-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:60px}
+    .logo{font-family:'Syne',sans-serif;font-weight:800;font-size:1.2rem;color:var(--text);text-decoration:none;letter-spacing:-0.02em}
+    .logo span{color:var(--accent)}
+    .nav-links{display:flex;gap:1.5rem}
+    .nav-links a{font-size:0.85rem;font-family:'Syne',sans-serif;color:var(--text2);text-decoration:none;transition:color 0.2s}
+    .nav-links a:hover{color:var(--text)}
+    .nav-links a.active{color:var(--accent)}
+    .layout{max-width:1100px;margin:0 auto;padding:3rem 2rem;display:grid;grid-template-columns:1fr 300px;gap:3rem;align-items:start}
+    @media(max-width:900px){.layout{grid-template-columns:1fr;padding:2rem 1.5rem}}
+    .breadcrumb{font-size:14px;font-family:'Syne',sans-serif;color:var(--text3);margin-bottom:1.5rem}
+    .breadcrumb a{color:var(--text3);text-decoration:none}
+    .breadcrumb a:hover{color:var(--text2)}
+    .breadcrumb span{margin:0 6px}
+    .post-tag{display:inline-block;font-size:11px;font-family:'Syne',sans-serif;font-weight:500;color:var(--accent);background:var(--accent-glow);border:1px solid rgba(0,212,168,0.2);border-radius:99px;padding:3px 10px;letter-spacing:0.05em;margin-bottom:1rem}
+    h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:clamp(2.1rem,3.4vw,3rem);letter-spacing:-0.02em;color:var(--text);line-height:1.1;margin-bottom:1rem}
+    .post-meta{display:flex;gap:1.5rem;font-size:14px;font-family:'Syne',sans-serif;color:var(--text3);margin-bottom:2.5rem;padding-bottom:1.5rem;border-bottom:1px solid var(--border)}
+    .article h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.55rem;font-weight:700;line-height:1.2;color:var(--text);margin:2.5rem 0 0.75rem}
+    .article h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.2rem;font-weight:600;line-height:1.25;color:var(--text);margin:2rem 0 0.5rem}
+    .article p{color:var(--text2);margin-bottom:1.1rem;font-size:1rem;line-height:1.8}
+    .article strong{color:var(--text);font-weight:600}
+    .article a.inline{color:var(--accent);text-decoration:none}
+    .article a.inline:hover{text-decoration:underline}
+    .article ul,.article ol{margin:0.5rem 0 1.25rem 1.5rem}
+    .article ul li,.article ol li{color:var(--text2);margin-bottom:0.4rem;font-size:1rem;line-height:1.8}
+    .article table{width:100%;border-collapse:collapse;margin:1.25rem 0 1.75rem;font-family:'Syne',sans-serif;font-size:0.85rem}
+    .article table th,.article table td{border:1px solid var(--border2);padding:10px 12px;text-align:left;color:var(--text2)}
+    .article table th{background:var(--bg2);color:var(--text);font-weight:600}
+    .article table tr:nth-child(even) td{background:rgba(255,255,255,0.02)}
+    .formula-box{background:var(--bg2);border:1px solid var(--border2);border-left:3px solid var(--accent);border-radius:var(--radius);padding:1.25rem 1.5rem;margin:1.5rem 0;font-family:monospace;font-size:1rem;color:var(--accent);line-height:1.8}
+    .formula-box span{color:var(--text2);font-family:'Cormorant Garamond',Georgia,serif;font-size:0.9rem;display:block;margin-top:0.5rem}
+    .example-box{background:var(--bg2);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.5rem;margin:1.5rem 0}
+    .example-box-title{font-family:'Syne',sans-serif;font-size:0.85rem;font-weight:600;color:var(--accent);margin-bottom:0.75rem;letter-spacing:0.05em;text-transform:uppercase}
+    .example-box p{margin-bottom:0.5rem;font-size:0.95rem}
+    .example-box p:last-child{margin-bottom:0}
+    .cta-box{background:var(--bg2);border:1px solid rgba(0,212,168,0.3);border-radius:var(--radius-lg);padding:1.5rem;margin:2.5rem 0;text-align:center}
+    .cta-box p{color:var(--text2);font-size:0.95rem;margin-bottom:1rem}
+    .cta-btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#021a14;font-family:'Syne',sans-serif;font-size:0.9rem;font-weight:600;padding:11px 22px;border-radius:var(--radius);text-decoration:none;transition:background 0.2s}
+    .cta-btn:hover{background:#00eabe}
+    .ad-slot{width:100%;overflow:hidden;text-align:center}
+    .ad-wrap{margin:2rem 0}
+    .sidebar{display:flex;flex-direction:column;gap:1.25rem;position:sticky;top:80px}
+    .side-card{background:var(--bg2);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.25rem}
+    .side-title{font-family:'Syne',sans-serif;font-size:0.9rem;font-weight:600;color:var(--text);margin-bottom:0.75rem}
+    .tool-link{display:flex;align-items:center;justify-content:space-between;padding:9px 11px;background:var(--bg3);border:1px solid var(--border);border-radius:var(--radius);text-decoration:none;margin-bottom:7px;transition:border-color 0.2s}
+    .tool-link:last-child{margin-bottom:0}
+    .tool-link:hover{border-color:var(--border2)}
+    .tool-link-name{font-size:0.82rem;font-family:'Syne',sans-serif;color:var(--text)}
+    .post-link{display:block;padding:9px 0;border-bottom:1px solid var(--border);text-decoration:none}
+    .post-link:last-child{border-bottom:none}
+    .post-link-title{font-size:0.82rem;font-family:'Syne',sans-serif;color:var(--text2);line-height:1.4;transition:color 0.2s}
+    .post-link:hover .post-link-title{color:var(--text)}
+    footer{border-top:1px solid var(--border);padding:2rem}
+    .footer-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+    .footer-copy{font-size:0.82rem;font-family:'Syne',sans-serif;color:var(--text3)}
+    .footer-links{display:flex;gap:1.5rem}
+    .footer-links a{font-size:0.82rem;font-family:'Syne',sans-serif;color:var(--text3);text-decoration:none}
+    .footer-links a:hover{color:var(--text2)}
+    @media(prefers-color-scheme:light){:root{--bg:#f5f7fa;--bg2:#ffffff;--bg3:#eef0f4;--border:rgba(0,0,0,0.08);--border2:rgba(0,0,0,0.14);--text:#0f1923;--text2:#4a5568;--text3:#7a8599;--accent:#009e7e;--accent-glow:rgba(0,158,126,0.12);}body{background:var(--bg);color:var(--text);}nav{background:rgba(245,247,250,0.92);}}
+    .cookie-banner{position:fixed;left:0;right:0;bottom:0;z-index:200;background:var(--bg2);border-top:1px solid var(--border2);padding:1rem 1.5rem;display:flex;align-items:center;justify-content:center;gap:1.5rem;flex-wrap:wrap;box-shadow:0 -4px 24px rgba(0,0,0,0.35)}
+    .cookie-banner.hidden{display:none}
+    .cookie-banner p{font-size:0.85rem;color:var(--text2);margin:0;font-weight:300;max-width:640px}
+    .cookie-banner a{color:var(--accent)}
+    .cookie-banner .actions{display:flex;gap:0.75rem;flex-shrink:0}
+    .btn-sm{font-family:'Syne',sans-serif;font-size:0.8rem;font-weight:600;padding:8px 18px;border-radius:var(--radius);border:none;cursor:pointer;transition:opacity 0.2s}
+    .btn-primary.btn-sm{background:var(--accent);color:#021a14}
+    .btn-secondary.btn-sm{background:transparent;color:var(--text2);border:1px solid var(--border2)}
+    .btn-sm:hover{opacity:0.85}
+      /* nav secondari: niente comportamento "sticky" della barra principale */
+    nav.breadcrumb,nav.footer-links{position:static;z-index:auto;background:none;backdrop-filter:none;-webkit-backdrop-filter:none;border:0;padding:0}
+    /* mobile: menu e footer vanno a capo (niente scorrimento orizzontale) */
+    @media(max-width:700px){nav[role="navigation"]{padding:0 1rem}.nav-inner{height:auto;flex-direction:column;align-items:flex-start;gap:2px;padding:10px 0}.nav-links{flex-wrap:wrap;gap:0.25rem 1.1rem}.nav-links a{white-space:nowrap}.footer-links{flex-wrap:wrap;gap:0.5rem 1.25rem}}
+    .article{min-width:0}
+    @media(max-width:700px){.article table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}.article table th,.article table td{min-width:110px}}
+  </style>
+</head>
+<body>
+
+<nav role="navigation" aria-label="Navigazione principale">
+  <div class="nav-inner">
+    <a href="/" class="logo">Calcolatore<span>Trading</span>.it</a>
+    <div class="nav-links">
+      <a href="/calcolatore-interesse-composto">Interesse composto</a>
+      <a href="/calcolatore-criterio-kelly">Criterio di Kelly</a>
+      <a href="/calcolatore-prezzo-medio-azioni">Prezzo medio</a>
+      <a href="/calcolatore-plusvalenze-azioni">Plusvalenze</a>
+      <a href="/blog" class="active">Blog</a>
+    </div>
+  </div>
+</nav>
+
+<div class="layout">
+  <article class="article">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Home</a><span>&rsaquo;</span>
+      <a href="/blog">Blog</a><span>&rsaquo;</span>
+      <span>BTP e obbligazioni</span>
+    </nav>
+
+    <div class="post-tag">Fiscalit&agrave;</div>
+    <h1>BTP e obbligazioni: tasse al 12,5% e 26% e rendimento netto</h1>
+    <div class="post-meta">
+      <span>15 dicembre 2026</span>
+      <span>9 min di lettura</span>
+    </div>
+
+    <!-- SLOT 1: Top articolo -->
+    <div class="ad-wrap"><div class="ad-slot">
+      <!-- ADSENSE SLOT 1 — In-article -->
+      <ins class="adsbygoogle" style="display:block;text-align:center;" data-ad-layout="in-article" data-ad-format="fluid" data-ad-client="ca-pub-1145255592067202" data-ad-slot="4333580337"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div></div>
+
+    <h2>In breve</h2>
+    <p>I <strong>titoli di Stato</strong> (BTP, BOT, CCT e i titoli degli Stati della white list) sono tassati al <strong>12,5%</strong>, sia sulle cedole sia sul guadagno in conto capitale. Le <strong>obbligazioni societarie</strong> e quelle di Paesi fuori dalla white list sono tassate al <strong>26%</strong>. Su entrambi si paga il bollo dello 0,20% l'anno.</p>
+    <p>La differenza di aliquota pesa pi&ugrave; di quanto sembri: per rendere al netto quanto un BTP, un'obbligazione societaria deve offrire un rendimento lordo pi&ugrave; alto di circa il <strong>18%</strong>. Un BTP al 3,5% lordo equivale a un'obbligazione societaria al 4,14%.</p>
+
+    <h2>Le aliquote, strumento per strumento</h2>
+    <table>
+      <thead><tr><th>Strumento</th><th>Cedole e interessi</th><th>Guadagno di vendita o rimborso</th></tr></thead>
+      <tbody>
+        <tr><td>BTP, BOT, CCT, BTP Italia, BTP Valore</td><td>12,5%</td><td>12,5%</td></tr>
+        <tr><td>Titoli di Stato di Paesi white list (Bund, OAT&hellip;)</td><td>12,5%</td><td>12,5%</td></tr>
+        <tr><td>Obbligazioni di organismi sovranazionali (BEI, Banca Mondiale)</td><td>12,5%</td><td>12,5%</td></tr>
+        <tr><td>Buoni fruttiferi postali</td><td>12,5%</td><td>&mdash;</td></tr>
+        <tr><td>Obbligazioni societarie e bancarie</td><td>26%</td><td>26%</td></tr>
+        <tr><td>Titoli di Stato di Paesi fuori dalla white list</td><td>26%</td><td>26%</td></tr>
+        <tr><td>ETF obbligazionari</td><td colspan="2">26%, ridotto in proporzione alla quota di titoli di Stato</td></tr>
+      </tbody>
+    </table>
+    <p>Anche il <strong>premio fedelt&agrave;</strong> di BTP Valore e BTP Italia, che spetta a chi compra in collocamento e tiene il titolo fino alla scadenza, &egrave; tassato al 12,5%. Chi compra sul mercato secondario non ha il premio, ma mantiene l'aliquota agevolata.</p>
+
+    <h2>Quanto rende davvero un BTP: il calcolo netto</h2>
+    <p>Il rendimento che vedi sui siti finanziari &egrave; quasi sempre <strong>lordo</strong>. Per avere il netto bisogna considerare tre cose: la cedola tassata, la differenza tra prezzo di acquisto e rimborso a 100, e il bollo.</p>
+    <div class="example-box">
+      <div class="example-box-title">Esempio: BTP a 5 anni comprato sotto la pari</div>
+      <p>Compri un BTP con cedola del <strong>3%</strong> a <strong>97</strong>, con scadenza tra 5 anni. A scadenza ti rimborsano 100.</p>
+      <p><strong>Cedola netta</strong>: 3 &times; (1 &minus; 12,5%) = 2,625 l'anno.</p>
+      <p><strong>Guadagno a scadenza</strong>: 3 punti, al netto 2,625, cio&egrave; circa 0,525 l'anno su 5 anni.</p>
+      <p><strong>Rendimento netto</strong>: (2,625 + 0,525) / 97 = circa <strong>3,25%</strong> l'anno, che diventa circa il <strong>3,05%</strong> togliendo il bollo dello 0,20%.</p>
+      <p><strong>Confronto</strong>: un'obbligazione societaria con cedola del <strong>4%</strong> comprata a 100 rende al netto 4 &times; 0,74 = 2,96%, cio&egrave; il <strong>2,76%</strong> dopo il bollo. Il BTP con cedola pi&ugrave; bassa rende di pi&ugrave;.</p>
+    </div>
+    <p>&Egrave; un calcolo semplificato, che non tiene conto del reinvestimento delle cedole e delle commissioni, ma basta per confrontare due titoli. Per vedere come cresce il capitale reinvestendo le cedole nette usa il <a class="inline" href="/calcolatore-interesse-composto">calcolatore dell'interesse composto</a> con il rendimento netto.</p>
+
+    <!-- SLOT 2: Meta articolo -->
+    <div class="ad-wrap"><div class="ad-slot">
+      <!-- ADSENSE SLOT 2 — In-article -->
+      <ins class="adsbygoogle" style="display:block;text-align:center;" data-ad-layout="in-article" data-ad-format="fluid" data-ad-client="ca-pub-1145255592067202" data-ad-slot="4333580337"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div></div>
+
+    <h2>Comprare sopra o sotto 100: cosa cambia per le tasse</h2>
+    <ul>
+      <li><strong>Sotto 100</strong> (come nell'esempio): a scadenza incassi un guadagno, tassato al 12,5%. Per i titoli emessi gi&agrave; sotto la pari, la parte di guadagno dovuta al prezzo di emissione (lo <strong>scarto di emissione</strong>) &egrave; tassata come interesse; il resto come plusvalenza. In entrambi i casi l'aliquota &egrave; il 12,5%.</li>
+      <li><strong>Sopra 100</strong>: a scadenza realizzi una <strong>minusvalenza</strong>, perch&eacute; ti rimborsano meno di quanto hai pagato. La puoi usare per ridurre le tasse su altri guadagni, ma con un limite (vedi sotto).</li>
+    </ul>
+    <p>Quando compri un BTP sul mercato secondario paghi anche il <strong>rateo</strong>, cio&egrave; la parte di cedola maturata dall'ultimo stacco. Non &egrave; un costo: lo recuperi con la cedola successiva.</p>
+
+    <h2>Le minusvalenze sui titoli di Stato valgono meno della met&agrave;</h2>
+    <p>Guadagni e perdite sui titoli di Stato sono redditi diversi, come quelli delle azioni, quindi si compensano tra loro. Per&ograve; entrano nel calcolo solo per il <strong>48,08%</strong> del loro importo: &egrave; il meccanismo che trasforma il 26% nel 12,5%.</p>
+    <div class="example-box">
+      <div class="example-box-title">Esempio</div>
+      <p>Vendi un BTP con una perdita di <strong>2.000 &euro;</strong>. Nello zainetto fiscale entrano 2.000 &times; 48,08% = <strong>962 &euro;</strong> di minusvalenza.</p>
+      <p>Se poi guadagni 2.000 &euro; su un'azione, compensi solo 962 &euro; e paghi il 26% sui restanti 1.038 &euro;: 270 &euro; di tasse.</p>
+    </div>
+    <p>Vale anche al contrario: una perdita su azioni compensa per intero un guadagno su BTP, che per&ograve; pesa solo per il 48,08%. Il dettaglio, con esempi, &egrave; nella guida alle <a class="inline" href="/blog/minusvalenze-in-scadenza-recupero">minusvalenze in scadenza</a>.</p>
+
+    <h2>Gli altri vantaggi dei titoli di Stato</h2>
+    <ul>
+      <li><strong>Esenti dall'imposta di successione</strong>: i titoli di Stato italiani e quelli equiparati non entrano nella base imponibile.</li>
+      <li><strong>Esclusi dall'ISEE</strong> fino a <strong>50.000 &euro;</strong> complessivi investiti in titoli di Stato e buoni fruttiferi postali. Pu&ograve; fare la differenza per l'accesso a bonus e agevolazioni legati all'ISEE.</li>
+      <li><strong>Esenti dalla Tobin tax</strong>, che si applica solo alle azioni.</li>
+    </ul>
+
+    <h2>Come si pagano le tasse</h2>
+    <p>In <strong>regime amministrato</strong> fa tutto la banca o il broker: trattiene il 12,5% sulle cedole quando le incassi e sul guadagno quando vendi o il titolo scade. In <strong>regime dichiarativo</strong>, con un broker estero, devi dichiarare le cedole nel quadro RM e i guadagni o le perdite nel quadro RT, indicando corrispettivo e costo al 48,08%. Il procedimento passo per passo, con un esempio che comprende un BTP, &egrave; nella guida al <a class="inline" href="/blog/quadro-rt-plusvalenze-come-compilare">quadro RT</a>. Con un broker estero c'&egrave; anche l'IVAFE al posto del bollo: vedi la guida sul <a class="inline" href="/blog/broker-estero-quadro-rw-ivafe">broker estero</a>.</p>
+
+    <h2>Errori comuni</h2>
+    <ol>
+      <li><strong>Confrontare rendimenti lordi</strong> tra un BTP e un'obbligazione societaria. Confronta sempre i netti.</li>
+      <li><strong>Guardare solo la cedola.</strong> Un titolo con cedola alta comprato molto sopra 100 pu&ograve; rendere meno di uno con cedola bassa comprato sotto la pari.</li>
+      <li><strong>Dimenticare il bollo.</strong> Lo 0,20% l'anno su un titolo che rende il 3% netto &egrave; quasi il 7% del rendimento.</li>
+      <li><strong>Considerare sicuro il prezzo prima della scadenza.</strong> Il rimborso a 100 &egrave; garantito solo a scadenza. Se i tassi salgono e devi vendere prima, puoi perdere.</li>
+    </ol>
+
+    <h2>BTP Valore e BTP Italia: conviene comprarli in collocamento?</h2>
+    <p>Il Tesoro emette periodicamente titoli riservati ai risparmiatori, come il <strong>BTP Valore</strong> (cedole crescenti nel tempo) e il <strong>BTP Italia</strong> (legato all'inflazione italiana). Comprandoli nei giorni di collocamento hai tre vantaggi: nessuna commissione di acquisto, prezzo alla pari (100) e un <strong>premio fedelt&agrave;</strong> finale, per esempio lo 0,8% del capitale nell'emissione di marzo 2026, se li tieni fino alla scadenza.</p>
+    <p>Il premio, per&ograve;, vale solo se arrivi davvero alla scadenza. Su un titolo a 6 anni lo 0,8% equivale a poco pi&ugrave; dello 0,13% l'anno: non &egrave; un motivo sufficiente per bloccare soldi che potrebbero servirti prima. Prima di sottoscrivere, confronta il rendimento netto con quello di un BTP ordinario di durata simile gi&agrave; quotato in Borsa: a volte il secondario offre di pi&ugrave;, anche senza premio.</p>
+    <p>Se pensi di vendere prima della scadenza, ricorda che il prezzo in Borsa dipende dai tassi del momento: se salgono, il titolo vale meno di 100 e il premio fedelt&agrave; non arriva.</p>
+
+    <h2>Domande frequenti</h2>
+    <h3>I BTP comprati tramite un ETF hanno il 12,5%?</h3>
+    <p>S&igrave;, ma solo sulla parte investita in titoli di Stato e con le regole degli ETF: guadagni come redditi di capitale, perdite come redditi diversi. Vedi la guida alle <a class="inline" href="/blog/tasse-etf-minusvalenze">tasse sugli ETF</a>.</p>
+    <h3>Il Bund tedesco &egrave; tassato al 12,5%?</h3>
+    <p>S&igrave;, la Germania &egrave; nella white list, come quasi tutti i Paesi dell'Unione europea e molti altri. Le obbligazioni delle societ&agrave; tedesche, invece, sono al 26%.</p>
+    <h3>Le obbligazioni bancarie hanno l'aliquota agevolata?</h3>
+    <p>No, sono obbligazioni societarie: 26%.</p>
+    <h3>Pago il bollo anche sui BOT?</h3>
+    <p>S&igrave;, lo 0,20% l'anno sul valore del dossier titoli, in proporzione al periodo di possesso. Fanno eccezione i buoni fruttiferi postali sotto i 5.000 &euro;.</p>
+    <p><em>Questa guida ha scopo informativo e non costituisce consulenza finanziaria o fiscale. Gli esempi usano numeri ipotetici; le regole sono aggiornate a dicembre 2026.</em></p>
+
+    <div class="cta-box">
+      <p>Simula come cresce il capitale reinvestendo cedole nette.</p>
+      <a href="/calcolatore-interesse-composto" class="cta-btn">&#128200; Apri il calcolatore interesse composto &rarr;</a>
+    </div>
+
+  </article>
+
+  <aside class="sidebar">
+    <div class="side-card">
+      <div class="side-title">Calcolatori</div>
+      <a href="/calcolatore-plusvalenze-azioni" class="tool-link"><span class="tool-link-name">&#128176; Calcolatore plusvalenze &rarr;</span></a>
+      <a href="/calcolatore-interesse-composto" class="tool-link"><span class="tool-link-name">&#128200; Interesse composto</span></a>
+      <a href="/calcolatore-dividendi-netti" class="tool-link"><span class="tool-link-name">&#128181; Dividendi netti</span></a>
+    </div>
+
+    <div class="side-card">
+      <div class="side-title">Altri articoli</div>
+      <a href="/blog/conto-deposito-btp-etf-monetario" class="post-link"><div class="post-link-title">Conto deposito, BOT o ETF monetario</div></a>
+      <a href="/blog/quadro-rt-plusvalenze-come-compilare" class="post-link"><div class="post-link-title">Quadro RT: come dichiarare plusvalenze e minusvalenze</div></a>
+      <a href="/blog/minusvalenze-in-scadenza-recupero" class="post-link"><div class="post-link-title">Minusvalenze in scadenza</div></a>
+    </div>
+  </aside>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <span class="footer-copy">&copy; 2026 CalcolatoreTrading.it — Tutti i diritti riservati</span>
+    <nav class="footer-links"><a href="/">Home</a><a href="/blog">Blog</a><a href="/chi-siamo">Chi siamo</a><a href="/privacy">Privacy</a><a href="/cookie">Cookie</a><a href="/disclaimer">Disclaimer</a><a href="/contatti">Contatti</a></nav>
+  </div>
+</footer>
+
+
+<script src="/assets/site.js" defer></script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ca1afd8f2fb141e2a18a1fe4e8e09523"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
